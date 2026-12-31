@@ -6,7 +6,7 @@
 --fossil:oklch(0.62 0.13 35);--clean:oklch(0.62 0.13 175)}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
-body{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;padding-bottom:64px}
 [hidden]{display:none!important}
 .cap{max-width:1180px;margin:0 auto;padding:56px 40px 80px}
 
@@ -58,6 +58,13 @@ transition:border-color .15s ease,box-shadow .15s ease}
 /* footnotes */
 .cap-notes{display:grid;gap:8px;border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
 .cap-note{margin:0;font-size:12px;color:var(--ink-3);max-width:70%}
+
+/* fixed footer; body padding-bottom leaves room for it */
+.site-footer{position:fixed;left:0;bottom:0;z-index:30;width:100%;padding:16px;background:var(--surface);border-top:1px solid var(--line)}
+.social-icons{display:flex;justify-content:center;gap:14px}
+.social-icons a{color:#888}
+.social-icons a:hover,.social-icons a:focus-visible{color:#333}
+.social-icons svg{display:block;height:30px;fill:currentColor}
 
 @media (max-width:720px){
 .cap{padding:32px 20px 56px}
