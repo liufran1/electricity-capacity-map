@@ -38,6 +38,7 @@ The US outline is drawn by hand for 133 blocks, in `scripts/shapes.mjs`, so redr
 - `app.js`: the map, key and headline
 - `dash.js`: loads the data and redraws on change
 - `shapes.js`: generated outlines
+- `og-image.png`: link preview image; it and the preview text in `index.html` quote 2025 figures, so refresh both when the data changes
 - `data/capacity.json`: generated capacity figures
 
 ## Credits
