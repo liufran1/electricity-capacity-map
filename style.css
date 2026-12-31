@@ -1,0 +1,42 @@
+:root{color-scheme:light dark;--color-fg:#1a1a1a;--color-fg-muted:#5f5d58;--color-bg:#fbfaf7;--color-border-line:#dedbd3;
+--cds-surface-popover:#fff;--cds-border:#dedbd3;--cds-shadow-popover:0 4px 16px rgb(0 0 0/.14);--cds-radius:8px;
+--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
+--cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-weight-medium:600;
+--cds-gap-sm:8px;--cds-gap-lg:20px;--cds-gap-xl:32px}
+@media (prefers-color-scheme:dark){:root{--color-fg:#f1efe9;--color-fg-muted:#aaa79f;--color-bg:#1c1b19;--color-border-line:#3a3834;--cds-surface-popover:#282724;--cds-border:#45423d;--cds-shadow-popover:0 4px 16px rgb(0 0 0/.5)}}
+body{margin:0;padding:32px 20px;background:var(--color-bg)}
+[hidden]{display:none!important}
+.dash-select{font:inherit;color:var(--color-fg);background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:6px 10px}
+.cap{--fossil:#b4602a;--clean:#1f9268;max-width:920px;margin:0 auto;color:var(--color-fg);font-family:var(--font-anthropic-sans);display:grid;gap:var(--cds-gap-xl);container-type:inline-size}
+.cap-h{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,5.4cqi,46px);line-height:1.12;margin:0;text-wrap:balance}
+.cap-sub{margin:10px 0 0;font-size:var(--cds-font-size-heading);line-height:1.45;color:var(--color-fg-muted);max-width:60ch}
+.cap-fig{display:grid;gap:var(--cds-gap-lg)}
+.cap-sides{display:flex;justify-content:space-between;gap:var(--cds-gap-lg)}
+.cap-side:last-child{text-align:right}
+.cap-side p{margin:0}
+.cap-name{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
+.cap-f .cap-name{color:color-mix(in srgb,var(--fossil) 78%,var(--color-fg))}
+.cap-c .cap-name{color:color-mix(in srgb,var(--clean) 78%,var(--color-fg))}
+.cap-big{font-family:var(--font-anthropic-serif);font-size:clamp(26px,5cqi,40px);line-height:1.15;white-space:nowrap}
+.cap-map{position:relative;min-height:220px}
+.cap-pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 18px;font-size:var(--cds-font-size-body);color:var(--color-fg-muted)}
+.cap-pick select{max-width:100%;font-size:var(--cds-font-size-heading)}
+.cap-map svg{display:block;margin:0 auto;max-width:100%;height:auto;overflow:visible}
+.cap-cell rect{stroke:none}
+.cap-cell.f rect{fill:color-mix(in srgb,var(--fossil) 24%,var(--color-bg))}
+.cap-cell.c rect{fill:color-mix(in srgb,var(--clean) 24%,var(--color-bg))}
+.cap-cell text{font-size:23px;text-anchor:middle;dominant-baseline:central;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.cap-cell.dim{opacity:.22}
+.cap-edge{fill:none;stroke:var(--color-fg);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-linecap:square}
+.cap-split{fill:none;stroke:var(--color-fg);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-dasharray:1 7;stroke-linecap:round}
+.cap-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);line-height:1.4;width:max-content;max-width:180px}
+.cap-tip b{display:block;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.cap-keys{display:grid;grid-template-columns:1fr 1fr;gap:var(--cds-gap-xl)}
+.cap-key{list-style:none;margin:0;padding:0}
+.cap-key li{display:grid;grid-template-columns:1.9em 1fr auto;align-items:baseline;gap:6px;padding:7px 0;border-top:1px solid var(--color-border-line);font-size:var(--cds-font-size-body)}
+.cap-key .n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cap-key small{display:block;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cap-notes{display:grid;gap:var(--cds-gap-sm)}
+.cap-keys h2{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 8px}
+.cap-note{margin:0;font-size:var(--cds-font-size-caption);line-height:1.5;color:var(--color-fg-muted);max-width:75ch}
+@container (max-width:520px){.cap-keys{grid-template-columns:1fr;gap:var(--cds-gap-lg)}}
