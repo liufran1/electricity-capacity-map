@@ -9,15 +9,15 @@
 <body>
 <article class="cap">
   <header>
-    <label class="cap-pick">Country <select class="dash-select" id="country" data-draw="country" data-source="us_capacity_2025"></select></label>
     <h1 class="cap-h" id="headline">Clean sources make up <span data-draw="cleanPct" data-source="totals" data-field="clean_pct" data-row="0">—</span> of power capacity in <span data-draw="place">—</span></h1>
     <p class="cap-sub">Each emoji represents <span data-draw="unit">—</span> of the generating capacity in place in <span data-draw="year">—</span>.</p>
   </header>
+  <div class="cap-sides">
+    <div class="cap-side cap-f"><p class="cap-big"><span data-draw="fossilGw" data-source="totals" data-field="fossil_gw" data-row="0">—</span><span class="cap-unit"> GW</span></p><p class="cap-name">Fossil</p></div>
+    <div class="cap-side cap-c"><p class="cap-big"><span data-draw="cleanGw" data-source="totals" data-field="clean_gw" data-row="0">—</span><span class="cap-unit"> GW</span></p><p class="cap-name">Clean</p></div>
+  </div>
+  <label class="cap-pick">Country <select class="dash-select" id="country" data-draw="country" data-source="us_capacity_2025"></select></label>
   <section class="cap-fig" id="capacity-map" data-embeddable>
-    <div class="cap-sides">
-      <div class="cap-side cap-f"><p class="cap-name">Fossil</p><p class="cap-big"><span data-draw="fossilGw" data-source="totals" data-field="fossil_gw" data-row="0">—</span> GW</p></div>
-      <div class="cap-side cap-c"><p class="cap-name">Clean</p><p class="cap-big"><span data-draw="cleanGw" data-source="totals" data-field="clean_gw" data-row="0">—</span> GW</p></div>
-    </div>
     <div class="cap-map dash-skeleton" id="emoji-map" data-draw="map" data-source="selected"></div>
     <div class="cap-keys">
       <div><h2>Fossil sources</h2><ul class="cap-key" data-draw="keyFossil"></ul></div>
