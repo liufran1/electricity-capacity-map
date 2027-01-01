@@ -39,10 +39,4 @@ body{margin:0;padding:32px 20px 96px;background:var(--color-bg)}
 .cap-keys h2{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 8px}
 .cap-note{margin:0;font-size:var(--cds-font-size-caption);line-height:1.5;color:var(--color-fg-faint);max-width:75ch}
 @container (max-width:520px){.cap-keys{grid-template-columns:1fr;gap:var(--cds-gap-lg)}}
-/* fixed footer; body padding-bottom leaves room for it */
-.site-footer{position:fixed;left:0;bottom:0;z-index:30;width:100%;box-sizing:border-box;padding:16px;background:var(--color-surface);border-top:1px solid var(--color-border-line)}
-.social-icons{display:flex;justify-content:center;align-items:center;gap:14px}
-.social-icons a{color:#888}
-.social-icons a:hover,.social-icons a:focus-visible{color:#333}
-.social-icons svg{display:block;height:30px;fill:currentColor}
-.social-icons .back-arrow{height:26px;fill:none;stroke:currentColor;stroke-width:60;stroke-linecap:round;stroke-linejoin:round}
+/* body padding-bottom leaves room for the shared footer, https://franklinliu.com/footer.js */
