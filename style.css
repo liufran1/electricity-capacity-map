@@ -1,42 +1,42 @@
-/* Colors and font match https://github.com/liufran1/EmissionsTreemap, which is light only. */
-:root{color-scheme:light;--color-fg:oklch(0.20 0.01 80);--color-fg-muted:oklch(0.42 0.01 80);--color-fg-faint:oklch(0.58 0.01 80);--color-bg:#f8f9fc;--color-surface:#fff;--color-border-line:oklch(0.90 0.008 80);
---font:Arial,Helvetica,sans-serif;--cds-radius:8px;
+/* Shared font and colors (--font, --bg, --surface, --line, --ink*) come from https://franklinliu.com/theme.css. Light only. */
+:root{color-scheme:light;
+--cds-radius:8px;
 --cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-weight-medium:600;
 --cds-gap-sm:8px;--cds-gap-lg:20px;--cds-gap-xl:32px}
-body{margin:0;padding:32px 20px 96px;background:var(--color-bg)}
+body{margin:0;padding:32px 20px 96px;background:var(--bg)}
 [hidden]{display:none!important}
-.dash-select{font:inherit;color:var(--color-fg);background:var(--color-surface);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:6px 10px}
-.cap{--fossil:oklch(0.62 0.13 35);--clean:oklch(0.62 0.13 175);max-width:920px;margin:0 auto;color:var(--color-fg);font-family:var(--font);display:grid;gap:var(--cds-gap-xl);container-type:inline-size}
+.dash-select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--cds-radius);padding:6px 10px}
+.cap{--fossil:oklch(0.62 0.13 35);--clean:oklch(0.62 0.13 175);max-width:920px;margin:0 auto;color:var(--ink);font-family:var(--font);display:grid;gap:var(--cds-gap-xl);container-type:inline-size}
 .cap-h{font-weight:300;letter-spacing:-.02em;font-size:clamp(28px,5.4cqi,46px);line-height:1.12;margin:0;text-wrap:balance}
-.cap-sub{margin:10px 0 0;font-size:var(--cds-font-size-heading);line-height:1.45;color:var(--color-fg-muted);max-width:60ch}
+.cap-sub{margin:10px 0 0;font-size:var(--cds-font-size-heading);line-height:1.45;color:var(--ink-2);max-width:60ch}
 .cap-fig{display:grid;gap:var(--cds-gap-lg)}
 .cap-sides{display:flex;justify-content:space-between;gap:var(--cds-gap-lg)}
 .cap-side:last-child{text-align:right}
 .cap-side p{margin:0}
 .cap-name{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
-.cap-f .cap-name{color:color-mix(in srgb,var(--fossil) 78%,var(--color-fg))}
-.cap-c .cap-name{color:color-mix(in srgb,var(--clean) 78%,var(--color-fg))}
+.cap-f .cap-name{color:color-mix(in srgb,var(--fossil) 78%,var(--ink))}
+.cap-c .cap-name{color:color-mix(in srgb,var(--clean) 78%,var(--ink))}
 .cap-big{letter-spacing:-.01em;font-size:clamp(26px,5cqi,40px);line-height:1.15;white-space:nowrap}
 .cap-map{position:relative;min-height:220px}
-.cap-pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 18px;font-size:var(--cds-font-size-body);color:var(--color-fg-muted)}
+.cap-pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 18px;font-size:var(--cds-font-size-body);color:var(--ink-2)}
 .cap-pick select{max-width:100%;font-size:var(--cds-font-size-heading)}
 .cap-map svg{display:block;margin:0 auto;max-width:100%;height:auto;overflow:visible}
 .cap-cell rect{stroke:none}
-.cap-cell.f rect{fill:color-mix(in srgb,var(--fossil) 28%,var(--color-bg))}
-.cap-cell.c rect{fill:color-mix(in srgb,var(--clean) 28%,var(--color-bg))}
+.cap-cell.f rect{fill:color-mix(in srgb,var(--fossil) 28%,var(--bg))}
+.cap-cell.c rect{fill:color-mix(in srgb,var(--clean) 28%,var(--bg))}
 .cap-cell text{font-size:23px;text-anchor:middle;dominant-baseline:central;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 .cap-cell.dim{opacity:.22}
-.cap-edge{fill:none;stroke:var(--color-fg);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-linecap:square}
-.cap-split{fill:none;stroke:var(--color-fg);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-dasharray:1 7;stroke-linecap:round}
-.cap-tip{position:absolute;pointer-events:none;background:var(--color-fg);color:var(--color-bg);box-shadow:0 8px 24px rgb(0 0 0/.18);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);line-height:1.4;width:max-content;max-width:180px}
+.cap-edge{fill:none;stroke:var(--ink);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-linecap:square}
+.cap-split{fill:none;stroke:var(--ink);stroke-width:2.5px;vector-effect:non-scaling-stroke;stroke-dasharray:1 7;stroke-linecap:round}
+.cap-tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);box-shadow:0 8px 24px rgb(0 0 0/.18);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);line-height:1.4;width:max-content;max-width:180px}
 .cap-tip b{display:block;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
 .cap-keys{display:grid;grid-template-columns:1fr 1fr;gap:var(--cds-gap-xl)}
 .cap-key{list-style:none;margin:0;padding:0}
-.cap-key li{display:grid;grid-template-columns:1.9em 1fr auto;align-items:baseline;gap:6px;padding:7px 0;border-top:1px solid var(--color-border-line);font-size:var(--cds-font-size-body)}
+.cap-key li{display:grid;grid-template-columns:1.9em 1fr auto;align-items:baseline;gap:6px;padding:7px 0;border-top:1px solid var(--line);font-size:var(--cds-font-size-body)}
 .cap-key .n{font-variant-numeric:tabular-nums;white-space:nowrap}
-.cap-key small{display:block;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cap-key small{display:block;color:var(--ink-2);font-size:var(--cds-font-size-caption)}
 .cap-notes{display:grid;gap:var(--cds-gap-sm)}
 .cap-keys h2{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 8px}
-.cap-note{margin:0;font-size:var(--cds-font-size-caption);line-height:1.5;color:var(--color-fg-faint);max-width:75ch}
+.cap-note{margin:0;font-size:var(--cds-font-size-caption);line-height:1.5;color:var(--ink-3);max-width:75ch}
 @container (max-width:520px){.cap-keys{grid-template-columns:1fr;gap:var(--cds-gap-lg)}}
 /* body padding-bottom leaves room for the shared footer, https://franklinliu.com/footer.js */
